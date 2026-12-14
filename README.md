@@ -1,6 +1,6 @@
 # Dólar América MCP server
 
-[![Dólar América MCP connector](https://glama.ai/mcp/connectors/com.dolaramerica/dolar-latam/badges/score.svg)](https://glama.ai/mcp/connectors/com.dolaramerica/dolar-latam)
+[![Dólar América MCP connector](https://glama.ai/mcp/connectors/com.dolaramerica/dolar-latam/badges/score.svg)](https://glama.ai/mcp/connectors/com.dolaramerica/dolar-latam) [![mcptry](https://mcptry.com/badge/com.dolaramerica/dolar-latam)](https://mcptry.com/servers/com.dolaramerica/dolar-latam)
 
 Remote [Model Context Protocol](https://modelcontextprotocol.io) server from [dolaramerica.com](https://dolaramerica.com) with open data for **16 Latin American countries**: live dollar rates (official, blue/parallel, MEP, CCL), daily history, probabilistic FX scenarios, and Argentina's live market panel (country risk, sovereign bonds, stocks, ADRs, CEDEARs, implied MEP/CCL), plus bitcoin in local currency, global markets and NYSE stocks with implied volatility.
 
